@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Design tokens ─────────────────────────────────────────────
+   Source of truth for palette lives here; Tailwind maps utilities
+   (bg-card, text-muted, …) to these variables via tailwind.config.js.
+   The accent uses oklch, so it cannot be expressed as a Tailwind
+   hex token — variables are required. */
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #1c1a17;
+  --muted: #57514b;
+  --faint: #8a8178;
+  --line: #eae4da;
+  --chip: #f2ede5;
+  --accent: oklch(0.52 0.15 250);
+  --accent-soft: oklch(0.95 0.02 250);
+  --nav: rgba(250, 248, 245, 0.85);
+}
+
+html[data-theme='dark'] {
+  --bg: #171614;
+  --card: #201e1b;
+  --ink: #f2efe9;
+  --muted: #b8b1a6;
+  --faint: #8a8178;
+  --line: #322f2a;
+  --chip: #2a2723;
+  --accent: oklch(0.68 0.13 250);
+  --accent-soft: oklch(0.28 0.04 250);
+  --nav: rgba(23, 22, 20, 0.85);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  transition: background 0.3s, color 0.3s;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ── Keyframes ─────────────────────────────────────────────── */
+@keyframes vpFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes vpFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Accessible focus ring that works across the warm palette */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
