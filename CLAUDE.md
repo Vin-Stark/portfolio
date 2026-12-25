@@ -32,7 +32,6 @@ Featured projects (in order):
 1. **Tailr** — AI-powered ATS-scoring and job application platform (React/TypeScript, Node/Express, PostgreSQL, AWS).
 2. **World Bank grant management systems** — enterprise financial systems (C#/.NET, SQL Server, Angular), contractor via Bahwan Cybertek.
 3. **ReflectX Health** — provider dashboard, 2nd Place at GMU Challenge X (React 18, Vite, React Router). No public links.
-4. **Real-Time Chat Application** — React, .NET, SQL Server, WebSockets.
 
 Contact is by personal email only: never put a phone number on the site or in `public/resume.pdf`.
 

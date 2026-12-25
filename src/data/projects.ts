@@ -84,20 +84,4 @@ export const projects: Project[] = [
     ],
     tags: ['React 18', 'Vite', 'React Router'],
   },
-  {
-    name: 'Real-Time Chat Application',
-    hook: 'A full-stack messaging app with real-time delivery, authentication, and persistent history.',
-    meta: '2025',
-    details: [
-      {
-        label: 'Problem',
-        body: 'Messages need to arrive instantly, stay private to signed-in users, and survive a refresh.',
-      },
-      {
-        label: 'Approach',
-        body: '.NET backend with JWT authentication and message history in SQL Server; React client connected over WebSockets.',
-      },
-    ],
-    tags: ['React', '.NET', 'SQL Server', 'WebSockets'],
-  },
 ];
