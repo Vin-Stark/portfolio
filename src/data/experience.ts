@@ -7,9 +7,9 @@ export interface ExperienceItem {
 
 export const experience: ExperienceItem[] = [
   {
-    period: 'May 2024 — Present',
+    period: 'May 2024 — Aug 2026',
     role: 'Software Developer, World Bank Group',
-    org: 'Contractor via Bahwan Cybertek · Hybrid',
-    body: 'Build and maintain enterprise financial applications for five trust-fund portfolios serving $1B+ in managed assets. Own features end-to-end — schema design through REST APIs to Angular and React UIs — in an Agile team with BAs, QA, and product owners.',
+    org: 'Contractor via Bahwan Cybertek',
+    body: 'Owned features end-to-end — SQL Server schema through C#/.NET API to Angular UI — on a grant management platform serving five concurrent trust funds ($1B+ portfolio). Designed 20+ relational schemas, shipped 100+ REST API endpoints, and fixed recurring production failures in multi-stage approval and transaction-routing logic. Built template routing and scheduled reminder jobs, shipping daily with QA and business analysts in an Agile/Scrum team.',
   },
 ];

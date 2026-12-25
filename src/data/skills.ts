@@ -6,18 +6,22 @@ export interface SkillGroup {
 export const skills: SkillGroup[] = [
   {
     title: 'Languages',
-    items: ['Python', 'SQL', 'TypeScript', 'JavaScript', 'C#', 'Java'],
+    items: ['TypeScript', 'JavaScript', 'C#', 'Python', 'SQL', 'Java'],
   },
   {
-    title: 'Frontend & backend',
-    items: ['React', 'Angular', 'Node.js', '.NET / ASP.NET Core', 'REST APIs', 'WebSockets'],
+    title: 'Frontend',
+    items: ['React', 'Angular', 'HTML', 'CSS', 'React Router', 'Vite'],
   },
   {
-    title: 'Data & ML',
-    items: ['Pandas', 'NumPy', 'Scikit-learn', 'FinBERT', 'XGBoost'],
+    title: 'Backend',
+    items: ['Node.js', 'Express', '.NET / ASP.NET Core', 'REST API design', 'WebSockets', 'JWT auth'],
   },
   {
-    title: 'Databases & tools',
-    items: ['SQL Server', 'PostgreSQL', 'Git', 'Jira', 'Agile / Scrum'],
+    title: 'Data & cloud',
+    items: ['PostgreSQL', 'SQL Server', 'NoSQL data modeling', 'AWS (EC2, S3)'],
+  },
+  {
+    title: 'Tools',
+    items: ['Git', 'GitHub', 'Playwright', 'Unix / Linux', 'Agile / Scrum'],
   },
 ];

@@ -3,7 +3,7 @@
 ## Purpose & Audience
 - This portfolio targets recruiters and hiring managers at MAANG-level and fintech companies (Amazon, Google, JPMorgan, Bloomberg, Capital One) for Summer 2027 SDE internships.
 - Every decision should answer: "Does this make a recruiter's 30-second scan land better?"
-- Positioning: full-stack engineer with enterprise financial-systems experience (World Bank) + MS Data Science (Financial Engineering) at George Mason.
+- Positioning: full-stack engineer with enterprise financial-systems experience (World Bank) + MS Data Analytics at George Mason.
 
 ## Tech Stack & Conventions
 - React 18 + TypeScript (strict mode), Vite, Tailwind CSS. No backend unless explicitly requested.
@@ -31,6 +31,10 @@ Each project must follow: one-sentence hook → tech stack → problem/challenge
 Featured projects (in order):
 1. **Tailr** — AI-powered ATS-scoring and job application platform (React/TypeScript, Node/Express, PostgreSQL, AWS).
 2. **World Bank grant management systems** — enterprise financial systems (C#/.NET, SQL Server, Angular), contractor via Bahwan Cybertek.
+3. **ReflectX Health** — provider dashboard, 2nd Place at GMU Challenge X (React 18, Vite, React Router). No public links.
+4. **Real-Time Chat Application** — React, .NET, SQL Server, WebSockets.
+
+Contact is by personal email only: never put a phone number on the site or in `public/resume.pdf`.
 
 The 2023 NLP publication (TIJER) was deliberately removed from the site (July 2026) — it's old and off-direction. Don't re-add it.
 Never fabricate metrics; use placeholders like `[METRIC]` and flag them for me to fill in.

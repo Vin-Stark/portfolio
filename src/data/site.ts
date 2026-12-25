@@ -1,7 +1,7 @@
 export const site = {
   initials: 'VP',
   name: 'Vinson Polumati',
-  email: 'vpolumat@gmu.edu',
+  email: 'polumativinson@gmail.com',
   github: 'https://github.com/Vin-Stark',
   linkedin: 'https://www.linkedin.com/in/vinsonpolumati/',
   resume: '/resume.pdf',

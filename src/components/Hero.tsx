@@ -44,9 +44,8 @@ export function Hero() {
         className="m-0 w-full max-w-[540px] text-[17px] leading-[1.6] text-muted [text-wrap:pretty]"
         style={{ animation: 'vpFadeUp 0.8s cubic-bezier(0.22,0.61,0.36,1) 0.22s both' }}
       >
-        Full-stack developer with 2+ years on a $1B+ trust-fund portfolio. Incoming MS Data
-        Science (Financial Engineering) student at George Mason. Seeking Summer 2027 SDE
-        internships.
+        Full-stack developer with 2+ years on a $1B+ trust-fund portfolio. MS Data Analytics
+        student at George Mason. Seeking Summer 2027 SDE internships.
       </p>
 
       <div

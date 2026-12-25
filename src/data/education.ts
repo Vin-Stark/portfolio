@@ -6,8 +6,8 @@ export interface EducationItem {
 
 export const education: EducationItem[] = [
   {
-    degree: 'MS Data Science — Financial Engineering',
-    school: 'George Mason University, Fairfax, VA',
+    degree: 'M.S. in Data Analytics',
+    school: 'George Mason University · GPA 4.00 / 4.00',
     period: 'Aug 2026 — May 2028',
   },
   {

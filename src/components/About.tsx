@@ -14,7 +14,8 @@ export function About() {
           I like systems where correctness matters — money moving between funds, approvals that
           can't be skipped, data that has to reconcile. Outside of engineering I've coached a
           high-school basketball team and taught guitar to kids in my community, which is where I
-          learned that explaining things clearly is most of the job.
+          learned that explaining things clearly is most of the job. I've also solved 150+ medium and hard
+          data structures and algorithms problems.
           <br />
           <br />
           <span className="text-sm text-faint">
