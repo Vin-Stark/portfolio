@@ -14,7 +14,7 @@ export const skills: SkillGroup[] = [
   },
   {
     title: 'Backend',
-    items: ['Node.js', 'Express', '.NET / ASP.NET Core', 'REST API design', 'WebSockets', 'JWT auth'],
+    items: ['Node.js', 'Express', '.NET / ASP.NET Core', 'REST API design', 'JWT auth'],
   },
   {
     title: 'Data & cloud',
